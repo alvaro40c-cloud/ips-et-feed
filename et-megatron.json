@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-07T04:35:07Z",
+  "generated": "2026-12-08T04:25:45Z",
   "source": "https://rules.emergingthreats.net/blockrules/compromised-ips.txt",
-  "count": 623,
-  "feed_bytes": 8947,
-  "feed_sha256": "849bbd06c65a08866d2ece0bf60c777754cd13617539edcd112efcd3a7ce31d2",
-  "rsc_sha256": "3cf09c3294178aeead86b8ae4545fcf893acb5ea730614b8ba79a6b66db823a6",
+  "count": 1255,
+  "feed_bytes": 17985,
+  "feed_sha256": "ec0306ed3eb472763487662b98cd70d1ca6a300473f0354bbb58e765821d966e",
+  "rsc_sha256": "e1b60b4fbaac4f57b36f7aa78d220384946a34983b469a795359f5fa73aacc0d",
   "tag": "realizado por megatron"
 }
