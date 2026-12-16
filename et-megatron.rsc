@@ -1,7 +1,7 @@
 # IPS-MEGATRON ET compromised - realizado por megatron
 # fuente: https://rules.emergingthreats.net/blockrules/compromised-ips.txt
-# generado: 2026-12-15T04:57:30Z
-# entradas: 1766
+# generado: 2026-12-16T03:56:52Z
+# entradas: 1775
 # destino: ips_megatron_et_a o ips_megatron_et_b (se elige la lista vacia al importar)
 :global ipsEtTarget "ips_megatron_et_a"
 :if ([:len [/ip firewall address-list find where list="ips_megatron_et_a"]] > 0) do={ :set ipsEtTarget "ips_megatron_et_b" }
@@ -85,6 +85,7 @@
 /ip firewall address-list add list=$ipsEtTarget address=20.229.185.186/32
 /ip firewall address-list add list=$ipsEtTarget address=20.235.35.230/32
 /ip firewall address-list add list=$ipsEtTarget address=20.243.208.191/32
+/ip firewall address-list add list=$ipsEtTarget address=20.244.9.148/32
 /ip firewall address-list add list=$ipsEtTarget address=23.94.219.128/32
 /ip firewall address-list add list=$ipsEtTarget address=23.132.164.215/32
 /ip firewall address-list add list=$ipsEtTarget address=23.227.147.163/32
@@ -109,6 +110,7 @@
 /ip firewall address-list add list=$ipsEtTarget address=27.79.7.241/32
 /ip firewall address-list add list=$ipsEtTarget address=27.79.40.217/32
 /ip firewall address-list add list=$ipsEtTarget address=27.79.41.224/32
+/ip firewall address-list add list=$ipsEtTarget address=27.79.43.22/32
 /ip firewall address-list add list=$ipsEtTarget address=27.79.44.162/32
 /ip firewall address-list add list=$ipsEtTarget address=27.79.44.255/32
 /ip firewall address-list add list=$ipsEtTarget address=27.79.45.215/32
@@ -117,6 +119,7 @@
 /ip firewall address-list add list=$ipsEtTarget address=27.79.47.163/32
 /ip firewall address-list add list=$ipsEtTarget address=27.110.166.67/32
 /ip firewall address-list add list=$ipsEtTarget address=27.150.188.148/32
+/ip firewall address-list add list=$ipsEtTarget address=27.254.190.148/32
 /ip firewall address-list add list=$ipsEtTarget address=27.254.192.185/32
 /ip firewall address-list add list=$ipsEtTarget address=31.6.1.249/32
 /ip firewall address-list add list=$ipsEtTarget address=31.57.61.223/32
@@ -141,6 +144,7 @@
 /ip firewall address-list add list=$ipsEtTarget address=35.93.36.215/32
 /ip firewall address-list add list=$ipsEtTarget address=35.95.79.2/32
 /ip firewall address-list add list=$ipsEtTarget address=35.130.192.180/32
+/ip firewall address-list add list=$ipsEtTarget address=35.206.132.190/32
 /ip firewall address-list add list=$ipsEtTarget address=35.206.133.147/32
 /ip firewall address-list add list=$ipsEtTarget address=35.206.139.131/32
 /ip firewall address-list add list=$ipsEtTarget address=35.206.139.159/32
@@ -154,13 +158,13 @@
 /ip firewall address-list add list=$ipsEtTarget address=35.206.153.241/32
 /ip firewall address-list add list=$ipsEtTarget address=35.206.163.19/32
 /ip firewall address-list add list=$ipsEtTarget address=35.206.163.211/32
+/ip firewall address-list add list=$ipsEtTarget address=35.206.163.251/32
 /ip firewall address-list add list=$ipsEtTarget address=35.206.164.189/32
 /ip firewall address-list add list=$ipsEtTarget address=35.206.167.114/32
 /ip firewall address-list add list=$ipsEtTarget address=35.206.169.253/32
 /ip firewall address-list add list=$ipsEtTarget address=35.206.176.1/32
 /ip firewall address-list add list=$ipsEtTarget address=35.206.177.22/32
 /ip firewall address-list add list=$ipsEtTarget address=35.206.178.206/32
-/ip firewall address-list add list=$ipsEtTarget address=35.206.183.110/32
 /ip firewall address-list add list=$ipsEtTarget address=35.206.188.198/32
 /ip firewall address-list add list=$ipsEtTarget address=35.206.191.72/32
 /ip firewall address-list add list=$ipsEtTarget address=35.210.1.5/32
@@ -178,6 +182,7 @@
 /ip firewall address-list add list=$ipsEtTarget address=35.210.23.62/32
 /ip firewall address-list add list=$ipsEtTarget address=35.210.23.177/32
 /ip firewall address-list add list=$ipsEtTarget address=35.210.29.250/32
+/ip firewall address-list add list=$ipsEtTarget address=35.210.30.110/32
 /ip firewall address-list add list=$ipsEtTarget address=35.210.36.43/32
 /ip firewall address-list add list=$ipsEtTarget address=35.210.37.166/32
 /ip firewall address-list add list=$ipsEtTarget address=35.210.42.29/32
@@ -208,10 +213,10 @@
 /ip firewall address-list add list=$ipsEtTarget address=35.210.104.233/32
 /ip firewall address-list add list=$ipsEtTarget address=35.210.107.114/32
 /ip firewall address-list add list=$ipsEtTarget address=35.210.114.22/32
+/ip firewall address-list add list=$ipsEtTarget address=35.210.122.62/32
 /ip firewall address-list add list=$ipsEtTarget address=35.210.123.92/32
 /ip firewall address-list add list=$ipsEtTarget address=35.210.123.201/32
 /ip firewall address-list add list=$ipsEtTarget address=35.210.125.227/32
-/ip firewall address-list add list=$ipsEtTarget address=35.210.133.203/32
 /ip firewall address-list add list=$ipsEtTarget address=35.210.139.247/32
 /ip firewall address-list add list=$ipsEtTarget address=35.210.140.168/32
 /ip firewall address-list add list=$ipsEtTarget address=35.210.141.155/32
@@ -225,7 +230,9 @@
 /ip firewall address-list add list=$ipsEtTarget address=35.210.158.251/32
 /ip firewall address-list add list=$ipsEtTarget address=35.210.160.35/32
 /ip firewall address-list add list=$ipsEtTarget address=35.210.167.3/32
+/ip firewall address-list add list=$ipsEtTarget address=35.210.167.237/32
 /ip firewall address-list add list=$ipsEtTarget address=35.210.170.229/32
+/ip firewall address-list add list=$ipsEtTarget address=35.210.173.124/32
 /ip firewall address-list add list=$ipsEtTarget address=35.210.174.30/32
 /ip firewall address-list add list=$ipsEtTarget address=35.210.178.57/32
 /ip firewall address-list add list=$ipsEtTarget address=35.210.178.114/32
@@ -262,6 +269,8 @@
 /ip firewall address-list add list=$ipsEtTarget address=35.210.252.134/32
 /ip firewall address-list add list=$ipsEtTarget address=35.210.253.236/32
 /ip firewall address-list add list=$ipsEtTarget address=35.210.254.82/32
+/ip firewall address-list add list=$ipsEtTarget address=35.210.254.127/32
+/ip firewall address-list add list=$ipsEtTarget address=35.210.255.198/32
 /ip firewall address-list add list=$ipsEtTarget address=35.214.134.43/32
 /ip firewall address-list add list=$ipsEtTarget address=35.214.160.88/32
 /ip firewall address-list add list=$ipsEtTarget address=35.214.162.235/32
@@ -446,7 +455,6 @@
 /ip firewall address-list add list=$ipsEtTarget address=45.7.230.195/32
 /ip firewall address-list add list=$ipsEtTarget address=45.7.230.210/32
 /ip firewall address-list add list=$ipsEtTarget address=45.7.231.221/32
-/ip firewall address-list add list=$ipsEtTarget address=45.14.225.216/32
 /ip firewall address-list add list=$ipsEtTarget address=45.17.39.120/32
 /ip firewall address-list add list=$ipsEtTarget address=45.39.84.149/32
 /ip firewall address-list add list=$ipsEtTarget address=45.43.63.207/32
@@ -461,10 +469,9 @@
 /ip firewall address-list add list=$ipsEtTarget address=45.121.25.115/32
 /ip firewall address-list add list=$ipsEtTarget address=45.122.121.124/32
 /ip firewall address-list add list=$ipsEtTarget address=45.132.246.196/32
+/ip firewall address-list add list=$ipsEtTarget address=45.137.180.165/32
 /ip firewall address-list add list=$ipsEtTarget address=45.140.192.242/32
 /ip firewall address-list add list=$ipsEtTarget address=45.148.10.61/32
-/ip firewall address-list add list=$ipsEtTarget address=45.156.87.50/32
-/ip firewall address-list add list=$ipsEtTarget address=45.156.87.70/32
 /ip firewall address-list add list=$ipsEtTarget address=45.158.187.17/32
 /ip firewall address-list add list=$ipsEtTarget address=45.163.1.131/32
 /ip firewall address-list add list=$ipsEtTarget address=45.164.39.253/32
@@ -476,6 +483,7 @@
 /ip firewall address-list add list=$ipsEtTarget address=45.177.147.146/32
 /ip firewall address-list add list=$ipsEtTarget address=45.180.16.0/32
 /ip firewall address-list add list=$ipsEtTarget address=45.183.218.125/32
+/ip firewall address-list add list=$ipsEtTarget address=45.187.121.38/32
 /ip firewall address-list add list=$ipsEtTarget address=45.191.132.3/32
 /ip firewall address-list add list=$ipsEtTarget address=45.194.92.46/32
 /ip firewall address-list add list=$ipsEtTarget address=45.195.221.26/32
@@ -494,6 +502,7 @@
 /ip firewall address-list add list=$ipsEtTarget address=48.102.130.124/32
 /ip firewall address-list add list=$ipsEtTarget address=49.0.24.107/32
 /ip firewall address-list add list=$ipsEtTarget address=49.0.87.123/32
+/ip firewall address-list add list=$ipsEtTarget address=49.37.227.131/32
 /ip firewall address-list add list=$ipsEtTarget address=49.51.35.134/32
 /ip firewall address-list add list=$ipsEtTarget address=49.51.75.123/32
 /ip firewall address-list add list=$ipsEtTarget address=49.51.184.212/32
@@ -505,7 +514,9 @@
 /ip firewall address-list add list=$ipsEtTarget address=49.164.114.179/32
 /ip firewall address-list add list=$ipsEtTarget address=49.204.74.149/32
 /ip firewall address-list add list=$ipsEtTarget address=49.207.40.162/32
+/ip firewall address-list add list=$ipsEtTarget address=49.207.246.51/32
 /ip firewall address-list add list=$ipsEtTarget address=49.248.223.6/32
+/ip firewall address-list add list=$ipsEtTarget address=50.6.20.66/32
 /ip firewall address-list add list=$ipsEtTarget address=50.6.20.133/32
 /ip firewall address-list add list=$ipsEtTarget address=50.6.22.217/32
 /ip firewall address-list add list=$ipsEtTarget address=50.6.22.250/32
@@ -530,6 +541,7 @@
 /ip firewall address-list add list=$ipsEtTarget address=50.6.200.212/32
 /ip firewall address-list add list=$ipsEtTarget address=50.6.201.218/32
 /ip firewall address-list add list=$ipsEtTarget address=50.6.201.228/32
+/ip firewall address-list add list=$ipsEtTarget address=50.6.201.240/32
 /ip firewall address-list add list=$ipsEtTarget address=50.6.202.250/32
 /ip firewall address-list add list=$ipsEtTarget address=50.6.203.107/32
 /ip firewall address-list add list=$ipsEtTarget address=50.6.203.176/32
@@ -581,7 +593,6 @@
 /ip firewall address-list add list=$ipsEtTarget address=51.124.171.14/32
 /ip firewall address-list add list=$ipsEtTarget address=51.124.186.154/32
 /ip firewall address-list add list=$ipsEtTarget address=51.158.146.185/32
-/ip firewall address-list add list=$ipsEtTarget address=51.178.26.238/32
 /ip firewall address-list add list=$ipsEtTarget address=51.178.84.57/32
 /ip firewall address-list add list=$ipsEtTarget address=51.195.40.26/32
 /ip firewall address-list add list=$ipsEtTarget address=51.222.37.115/32
@@ -619,6 +630,7 @@
 /ip firewall address-list add list=$ipsEtTarget address=59.103.237.123/32
 /ip firewall address-list add list=$ipsEtTarget address=59.144.92.154/32
 /ip firewall address-list add list=$ipsEtTarget address=59.144.137.78/32
+/ip firewall address-list add list=$ipsEtTarget address=59.153.151.173/32
 /ip firewall address-list add list=$ipsEtTarget address=59.179.31.238/32
 /ip firewall address-list add list=$ipsEtTarget address=60.199.224.2/32
 /ip firewall address-list add list=$ipsEtTarget address=60.199.224.55/32
@@ -641,7 +653,6 @@
 /ip firewall address-list add list=$ipsEtTarget address=64.188.23.200/32
 /ip firewall address-list add list=$ipsEtTarget address=64.202.191.109/32
 /ip firewall address-list add list=$ipsEtTarget address=64.225.38.156/32
-/ip firewall address-list add list=$ipsEtTarget address=64.225.120.184/32
 /ip firewall address-list add list=$ipsEtTarget address=64.227.120.102/32
 /ip firewall address-list add list=$ipsEtTarget address=64.235.37.174/32
 /ip firewall address-list add list=$ipsEtTarget address=65.109.164.234/32
@@ -765,9 +776,6 @@
 /ip firewall address-list add list=$ipsEtTarget address=93.123.109.119/32
 /ip firewall address-list add list=$ipsEtTarget address=93.123.109.181/32
 /ip firewall address-list add list=$ipsEtTarget address=93.123.109.183/32
-/ip firewall address-list add list=$ipsEtTarget address=93.152.221.19/32
-/ip firewall address-list add list=$ipsEtTarget address=93.152.221.36/32
-/ip firewall address-list add list=$ipsEtTarget address=93.152.221.43/32
 /ip firewall address-list add list=$ipsEtTarget address=94.20.62.78/32
 /ip firewall address-list add list=$ipsEtTarget address=94.20.62.126/32
 /ip firewall address-list add list=$ipsEtTarget address=94.182.168.149/32
@@ -790,7 +798,6 @@
 /ip firewall address-list add list=$ipsEtTarget address=98.71.8.129/32
 /ip firewall address-list add list=$ipsEtTarget address=98.175.205.140/32
 /ip firewall address-list add list=$ipsEtTarget address=99.92.204.98/32
-/ip firewall address-list add list=$ipsEtTarget address=101.32.126.162/32
 /ip firewall address-list add list=$ipsEtTarget address=101.32.240.31/32
 /ip firewall address-list add list=$ipsEtTarget address=101.32.241.122/32
 /ip firewall address-list add list=$ipsEtTarget address=101.33.81.189/32
@@ -801,11 +808,13 @@
 /ip firewall address-list add list=$ipsEtTarget address=101.36.127.11/32
 /ip firewall address-list add list=$ipsEtTarget address=101.46.67.26/32
 /ip firewall address-list add list=$ipsEtTarget address=101.47.8.113/32
+/ip firewall address-list add list=$ipsEtTarget address=101.47.8.188/32
 /ip firewall address-list add list=$ipsEtTarget address=101.47.20.56/32
 /ip firewall address-list add list=$ipsEtTarget address=101.47.158.56/32
 /ip firewall address-list add list=$ipsEtTarget address=101.53.149.146/32
 /ip firewall address-list add list=$ipsEtTarget address=101.53.149.165/32
 /ip firewall address-list add list=$ipsEtTarget address=101.79.167.183/32
+/ip firewall address-list add list=$ipsEtTarget address=101.91.126.150/32
 /ip firewall address-list add list=$ipsEtTarget address=101.96.192.45/32
 /ip firewall address-list add list=$ipsEtTarget address=101.96.193.145/32
 /ip firewall address-list add list=$ipsEtTarget address=101.96.193.183/32
@@ -853,7 +862,6 @@
 /ip firewall address-list add list=$ipsEtTarget address=103.88.76.27/32
 /ip firewall address-list add list=$ipsEtTarget address=103.89.136.111/32
 /ip firewall address-list add list=$ipsEtTarget address=103.91.246.101/32
-/ip firewall address-list add list=$ipsEtTarget address=103.94.164.111/32
 /ip firewall address-list add list=$ipsEtTarget address=103.95.40.58/32
 /ip firewall address-list add list=$ipsEtTarget address=103.97.135.244/32
 /ip firewall address-list add list=$ipsEtTarget address=103.98.152.181/32
@@ -877,6 +885,7 @@
 /ip firewall address-list add list=$ipsEtTarget address=103.154.241.42/32
 /ip firewall address-list add list=$ipsEtTarget address=103.155.47.50/32
 /ip firewall address-list add list=$ipsEtTarget address=103.155.85.232/32
+/ip firewall address-list add list=$ipsEtTarget address=103.158.132.163/32
 /ip firewall address-list add list=$ipsEtTarget address=103.159.54.61/32
 /ip firewall address-list add list=$ipsEtTarget address=103.159.199.43/32
 /ip firewall address-list add list=$ipsEtTarget address=103.161.16.196/32
@@ -969,7 +978,6 @@
 /ip firewall address-list add list=$ipsEtTarget address=109.205.211.34/32
 /ip firewall address-list add list=$ipsEtTarget address=110.166.67.189/32
 /ip firewall address-list add list=$ipsEtTarget address=111.68.107.91/32
-/ip firewall address-list add list=$ipsEtTarget address=111.119.44.29/32
 /ip firewall address-list add list=$ipsEtTarget address=111.230.133.173/32
 /ip firewall address-list add list=$ipsEtTarget address=111.230.137.115/32
 /ip firewall address-list add list=$ipsEtTarget address=111.238.174.6/32
@@ -999,7 +1007,6 @@
 /ip firewall address-list add list=$ipsEtTarget address=115.132.203.61/32
 /ip firewall address-list add list=$ipsEtTarget address=115.160.97.208/32
 /ip firewall address-list add list=$ipsEtTarget address=115.178.75.242/31
-/ip firewall address-list add list=$ipsEtTarget address=115.190.62.199/32
 /ip firewall address-list add list=$ipsEtTarget address=115.191.30.208/32
 /ip firewall address-list add list=$ipsEtTarget address=115.243.248.82/32
 /ip firewall address-list add list=$ipsEtTarget address=116.71.136.125/32
@@ -1007,7 +1014,6 @@
 /ip firewall address-list add list=$ipsEtTarget address=116.99.171.133/32
 /ip firewall address-list add list=$ipsEtTarget address=116.99.171.177/32
 /ip firewall address-list add list=$ipsEtTarget address=116.99.172.3/32
-/ip firewall address-list add list=$ipsEtTarget address=116.99.173.142/32
 /ip firewall address-list add list=$ipsEtTarget address=116.110.0.49/32
 /ip firewall address-list add list=$ipsEtTarget address=116.110.4.11/32
 /ip firewall address-list add list=$ipsEtTarget address=116.110.4.181/32
@@ -1015,7 +1021,6 @@
 /ip firewall address-list add list=$ipsEtTarget address=116.110.7.134/32
 /ip firewall address-list add list=$ipsEtTarget address=116.110.144.187/32
 /ip firewall address-list add list=$ipsEtTarget address=116.110.145.132/32
-/ip firewall address-list add list=$ipsEtTarget address=116.110.150.166/32
 /ip firewall address-list add list=$ipsEtTarget address=116.110.154.143/32
 /ip firewall address-list add list=$ipsEtTarget address=116.110.154.170/32
 /ip firewall address-list add list=$ipsEtTarget address=116.110.155.23/32
@@ -1028,7 +1033,6 @@
 /ip firewall address-list add list=$ipsEtTarget address=116.110.220.219/32
 /ip firewall address-list add list=$ipsEtTarget address=116.110.221.112/32
 /ip firewall address-list add list=$ipsEtTarget address=116.118.6.157/32
-/ip firewall address-list add list=$ipsEtTarget address=117.2.125.84/32
 /ip firewall address-list add list=$ipsEtTarget address=117.6.44.221/32
 /ip firewall address-list add list=$ipsEtTarget address=117.50.70.169/32
 /ip firewall address-list add list=$ipsEtTarget address=117.62.22.127/32
@@ -1055,7 +1059,6 @@
 /ip firewall address-list add list=$ipsEtTarget address=118.194.228.101/32
 /ip firewall address-list add list=$ipsEtTarget address=118.194.251.197/32
 /ip firewall address-list add list=$ipsEtTarget address=119.18.55.118/32
-/ip firewall address-list add list=$ipsEtTarget address=119.28.24.232/32
 /ip firewall address-list add list=$ipsEtTarget address=119.28.46.114/32
 /ip firewall address-list add list=$ipsEtTarget address=119.28.106.64/32
 /ip firewall address-list add list=$ipsEtTarget address=119.92.70.82/32
@@ -1065,6 +1068,7 @@
 /ip firewall address-list add list=$ipsEtTarget address=120.28.109.188/32
 /ip firewall address-list add list=$ipsEtTarget address=120.36.82.210/32
 /ip firewall address-list add list=$ipsEtTarget address=120.48.38.253/32
+/ip firewall address-list add list=$ipsEtTarget address=120.48.41.163/32
 /ip firewall address-list add list=$ipsEtTarget address=120.48.109.10/32
 /ip firewall address-list add list=$ipsEtTarget address=120.48.112.221/32
 /ip firewall address-list add list=$ipsEtTarget address=121.30.239.86/32
@@ -1075,6 +1079,7 @@
 /ip firewall address-list add list=$ipsEtTarget address=121.184.144.232/32
 /ip firewall address-list add list=$ipsEtTarget address=121.191.98.90/32
 /ip firewall address-list add list=$ipsEtTarget address=121.227.152.171/32
+/ip firewall address-list add list=$ipsEtTarget address=121.229.205.104/32
 /ip firewall address-list add list=$ipsEtTarget address=122.8.154.235/32
 /ip firewall address-list add list=$ipsEtTarget address=122.51.79.27/32
 /ip firewall address-list add list=$ipsEtTarget address=122.51.180.215/32
@@ -1101,10 +1106,8 @@
 /ip firewall address-list add list=$ipsEtTarget address=124.156.139.21/32
 /ip firewall address-list add list=$ipsEtTarget address=124.156.169.173/32
 /ip firewall address-list add list=$ipsEtTarget address=124.156.183.103/32
-/ip firewall address-list add list=$ipsEtTarget address=124.156.202.105/32
 /ip firewall address-list add list=$ipsEtTarget address=124.156.204.3/32
 /ip firewall address-list add list=$ipsEtTarget address=124.156.205.76/32
-/ip firewall address-list add list=$ipsEtTarget address=124.156.205.117/32
 /ip firewall address-list add list=$ipsEtTarget address=124.156.219.48/32
 /ip firewall address-list add list=$ipsEtTarget address=124.156.225.252/32
 /ip firewall address-list add list=$ipsEtTarget address=124.174.7.42/32
@@ -1117,6 +1120,7 @@
 /ip firewall address-list add list=$ipsEtTarget address=125.138.175.113/32
 /ip firewall address-list add list=$ipsEtTarget address=125.142.37.91/32
 /ip firewall address-list add list=$ipsEtTarget address=125.162.165.165/32
+/ip firewall address-list add list=$ipsEtTarget address=125.162.167.112/32
 /ip firewall address-list add list=$ipsEtTarget address=125.227.174.182/32
 /ip firewall address-list add list=$ipsEtTarget address=128.1.32.150/32
 /ip firewall address-list add list=$ipsEtTarget address=128.1.42.111/32
@@ -1138,6 +1142,7 @@
 /ip firewall address-list add list=$ipsEtTarget address=129.121.123.80/32
 /ip firewall address-list add list=$ipsEtTarget address=129.121.136.31/32
 /ip firewall address-list add list=$ipsEtTarget address=129.121.137.135/32
+/ip firewall address-list add list=$ipsEtTarget address=129.121.137.232/32
 /ip firewall address-list add list=$ipsEtTarget address=129.121.138.109/32
 /ip firewall address-list add list=$ipsEtTarget address=129.121.138.211/32
 /ip firewall address-list add list=$ipsEtTarget address=129.121.139.41/32
@@ -1154,14 +1159,15 @@
 /ip firewall address-list add list=$ipsEtTarget address=129.121.143.191/32
 /ip firewall address-list add list=$ipsEtTarget address=129.121.144.119/32
 /ip firewall address-list add list=$ipsEtTarget address=129.121.144.152/32
+/ip firewall address-list add list=$ipsEtTarget address=129.121.144.245/32
 /ip firewall address-list add list=$ipsEtTarget address=129.121.145.8/32
 /ip firewall address-list add list=$ipsEtTarget address=129.121.145.187/32
 /ip firewall address-list add list=$ipsEtTarget address=129.121.145.190/32
 /ip firewall address-list add list=$ipsEtTarget address=129.121.146.180/32
 /ip firewall address-list add list=$ipsEtTarget address=129.121.146.202/32
+/ip firewall address-list add list=$ipsEtTarget address=129.121.147.118/32
 /ip firewall address-list add list=$ipsEtTarget address=129.121.147.193/32
 /ip firewall address-list add list=$ipsEtTarget address=129.121.151.7/32
-/ip firewall address-list add list=$ipsEtTarget address=130.12.181.21/32
 /ip firewall address-list add list=$ipsEtTarget address=130.12.182.107/32
 /ip firewall address-list add list=$ipsEtTarget address=130.61.148.1/32
 /ip firewall address-list add list=$ipsEtTarget address=130.131.220.95/32
@@ -1189,8 +1195,6 @@
 /ip firewall address-list add list=$ipsEtTarget address=137.131.139.17/32
 /ip firewall address-list add list=$ipsEtTarget address=137.184.144.54/32
 /ip firewall address-list add list=$ipsEtTarget address=138.68.7.3/32
-/ip firewall address-list add list=$ipsEtTarget address=138.68.52.177/32
-/ip firewall address-list add list=$ipsEtTarget address=138.68.247.167/32
 /ip firewall address-list add list=$ipsEtTarget address=138.84.42.152/32
 /ip firewall address-list add list=$ipsEtTarget address=139.59.94.63/32
 /ip firewall address-list add list=$ipsEtTarget address=139.198.113.29/32
@@ -1208,6 +1212,7 @@
 /ip firewall address-list add list=$ipsEtTarget address=143.110.136.221/32
 /ip firewall address-list add list=$ipsEtTarget address=143.110.145.158/32
 /ip firewall address-list add list=$ipsEtTarget address=144.31.185.241/32
+/ip firewall address-list add list=$ipsEtTarget address=144.48.243.18/32
 /ip firewall address-list add list=$ipsEtTarget address=144.225.6.126/32
 /ip firewall address-list add list=$ipsEtTarget address=145.239.78.180/32
 /ip firewall address-list add list=$ipsEtTarget address=145.239.89.124/32
@@ -1280,14 +1285,14 @@
 /ip firewall address-list add list=$ipsEtTarget address=156.227.238.219/32
 /ip firewall address-list add list=$ipsEtTarget address=156.232.10.218/32
 /ip firewall address-list add list=$ipsEtTarget address=156.232.13.218/32
+/ip firewall address-list add list=$ipsEtTarget address=156.235.89.95/32
 /ip firewall address-list add list=$ipsEtTarget address=156.235.89.153/32
 /ip firewall address-list add list=$ipsEtTarget address=156.236.66.15/32
-/ip firewall address-list add list=$ipsEtTarget address=157.20.201.153/32
+/ip firewall address-list add list=$ipsEtTarget address=157.66.47.161/32
 /ip firewall address-list add list=$ipsEtTarget address=157.66.101.208/32
 /ip firewall address-list add list=$ipsEtTarget address=157.66.255.45/32
 /ip firewall address-list add list=$ipsEtTarget address=157.173.127.51/32
 /ip firewall address-list add list=$ipsEtTarget address=157.230.95.45/32
-/ip firewall address-list add list=$ipsEtTarget address=157.230.157.213/32
 /ip firewall address-list add list=$ipsEtTarget address=157.230.239.31/32
 /ip firewall address-list add list=$ipsEtTarget address=157.245.145.236/32
 /ip firewall address-list add list=$ipsEtTarget address=158.69.112.222/32
@@ -1311,6 +1316,7 @@
 /ip firewall address-list add list=$ipsEtTarget address=160.119.71.100/32
 /ip firewall address-list add list=$ipsEtTarget address=160.187.158.119/32
 /ip firewall address-list add list=$ipsEtTarget address=160.242.67.112/32
+/ip firewall address-list add list=$ipsEtTarget address=160.251.202.50/32
 /ip firewall address-list add list=$ipsEtTarget address=160.251.202.248/32
 /ip firewall address-list add list=$ipsEtTarget address=161.10.78.175/32
 /ip firewall address-list add list=$ipsEtTarget address=161.35.105.249/32
@@ -1348,13 +1354,14 @@
 /ip firewall address-list add list=$ipsEtTarget address=165.154.200.214/32
 /ip firewall address-list add list=$ipsEtTarget address=165.154.202.254/32
 /ip firewall address-list add list=$ipsEtTarget address=165.154.203.20/32
+/ip firewall address-list add list=$ipsEtTarget address=165.154.208.159/32
 /ip firewall address-list add list=$ipsEtTarget address=165.154.227.8/32
 /ip firewall address-list add list=$ipsEtTarget address=165.154.236.104/32
 /ip firewall address-list add list=$ipsEtTarget address=165.154.255.63/32
 /ip firewall address-list add list=$ipsEtTarget address=165.210.33.44/32
-/ip firewall address-list add list=$ipsEtTarget address=165.227.16.226/32
 /ip firewall address-list add list=$ipsEtTarget address=165.227.160.189/32
 /ip firewall address-list add list=$ipsEtTarget address=165.227.204.92/32
+/ip firewall address-list add list=$ipsEtTarget address=166.1.1.157/32
 /ip firewall address-list add list=$ipsEtTarget address=166.1.237.230/32
 /ip firewall address-list add list=$ipsEtTarget address=166.62.41.190/32
 /ip firewall address-list add list=$ipsEtTarget address=166.148.146.247/32
@@ -1362,7 +1369,6 @@
 /ip firewall address-list add list=$ipsEtTarget address=167.71.211.40/32
 /ip firewall address-list add list=$ipsEtTarget address=167.86.91.102/32
 /ip firewall address-list add list=$ipsEtTarget address=167.99.98.129/32
-/ip firewall address-list add list=$ipsEtTarget address=167.99.165.244/32
 /ip firewall address-list add list=$ipsEtTarget address=167.233.198.219/32
 /ip firewall address-list add list=$ipsEtTarget address=168.76.131.178/32
 /ip firewall address-list add list=$ipsEtTarget address=168.119.158.42/32
@@ -1370,7 +1376,6 @@
 /ip firewall address-list add list=$ipsEtTarget address=168.167.228.123/32
 /ip firewall address-list add list=$ipsEtTarget address=168.181.107.12/32
 /ip firewall address-list add list=$ipsEtTarget address=168.205.190.245/32
-/ip firewall address-list add list=$ipsEtTarget address=168.220.253.106/32
 /ip firewall address-list add list=$ipsEtTarget address=168.220.253.109/32
 /ip firewall address-list add list=$ipsEtTarget address=168.222.49.40/32
 /ip firewall address-list add list=$ipsEtTarget address=170.0.212.198/32
@@ -1399,6 +1404,7 @@
 /ip firewall address-list add list=$ipsEtTarget address=171.231.195.211/32
 /ip firewall address-list add list=$ipsEtTarget address=171.231.198.69/32
 /ip firewall address-list add list=$ipsEtTarget address=171.231.198.80/32
+/ip firewall address-list add list=$ipsEtTarget address=171.231.198.186/32
 /ip firewall address-list add list=$ipsEtTarget address=171.237.170.148/32
 /ip firewall address-list add list=$ipsEtTarget address=171.243.148.16/32
 /ip firewall address-list add list=$ipsEtTarget address=171.243.148.53/32
@@ -1479,23 +1485,22 @@
 /ip firewall address-list add list=$ipsEtTarget address=183.103.119.28/32
 /ip firewall address-list add list=$ipsEtTarget address=183.103.119.177/32
 /ip firewall address-list add list=$ipsEtTarget address=184.36.122.215/32
-/ip firewall address-list add list=$ipsEtTarget address=184.51.33.18/32
+/ip firewall address-list add list=$ipsEtTarget address=184.51.33.18/31
 /ip firewall address-list add list=$ipsEtTarget address=184.168.21.211/32
 /ip firewall address-list add list=$ipsEtTarget address=185.9.193.111/32
 /ip firewall address-list add list=$ipsEtTarget address=185.28.61.19/32
 /ip firewall address-list add list=$ipsEtTarget address=185.42.21.94/32
 /ip firewall address-list add list=$ipsEtTarget address=185.87.121.27/32
 /ip firewall address-list add list=$ipsEtTarget address=185.106.244.111/32
+/ip firewall address-list add list=$ipsEtTarget address=185.136.205.177/32
 /ip firewall address-list add list=$ipsEtTarget address=185.143.197.45/32
 /ip firewall address-list add list=$ipsEtTarget address=185.158.22.150/32
 /ip firewall address-list add list=$ipsEtTarget address=185.193.240.246/32
 /ip firewall address-list add list=$ipsEtTarget address=185.194.205.32/32
-/ip firewall address-list add list=$ipsEtTarget address=185.202.238.70/32
 /ip firewall address-list add list=$ipsEtTarget address=185.206.32.100/32
 /ip firewall address-list add list=$ipsEtTarget address=185.207.67.213/32
 /ip firewall address-list add list=$ipsEtTarget address=185.223.93.198/32
 /ip firewall address-list add list=$ipsEtTarget address=185.225.41.192/32
-/ip firewall address-list add list=$ipsEtTarget address=185.226.94.203/32
 /ip firewall address-list add list=$ipsEtTarget address=185.227.144.174/32
 /ip firewall address-list add list=$ipsEtTarget address=185.229.90.198/32
 /ip firewall address-list add list=$ipsEtTarget address=185.233.3.95/32
@@ -1526,6 +1531,7 @@
 /ip firewall address-list add list=$ipsEtTarget address=187.94.255.213/32
 /ip firewall address-list add list=$ipsEtTarget address=187.107.27.62/32
 /ip firewall address-list add list=$ipsEtTarget address=187.110.238.50/32
+/ip firewall address-list add list=$ipsEtTarget address=187.111.28.131/32
 /ip firewall address-list add list=$ipsEtTarget address=187.132.134.205/32
 /ip firewall address-list add list=$ipsEtTarget address=187.141.71.166/32
 /ip firewall address-list add list=$ipsEtTarget address=187.154.135.197/32
@@ -1554,6 +1560,9 @@
 /ip firewall address-list add list=$ipsEtTarget address=189.230.7.225/32
 /ip firewall address-list add list=$ipsEtTarget address=189.238.220.199/32
 /ip firewall address-list add list=$ipsEtTarget address=189.244.46.28/32
+/ip firewall address-list add list=$ipsEtTarget address=189.244.47.130/32
+/ip firewall address-list add list=$ipsEtTarget address=189.244.57.86/32
+/ip firewall address-list add list=$ipsEtTarget address=189.244.60.116/32
 /ip firewall address-list add list=$ipsEtTarget address=189.244.63.146/32
 /ip firewall address-list add list=$ipsEtTarget address=189.251.98.157/32
 /ip firewall address-list add list=$ipsEtTarget address=190.92.148.159/32
@@ -1621,6 +1630,7 @@
 /ip firewall address-list add list=$ipsEtTarget address=198.44.84.10/32
 /ip firewall address-list add list=$ipsEtTarget address=198.44.111.114/32
 /ip firewall address-list add list=$ipsEtTarget address=198.44.125.224/32
+/ip firewall address-list add list=$ipsEtTarget address=198.46.168.34/32
 /ip firewall address-list add list=$ipsEtTarget address=198.98.62.211/32
 /ip firewall address-list add list=$ipsEtTarget address=198.251.67.120/32
 /ip firewall address-list add list=$ipsEtTarget address=199.19.225.232/32
@@ -1661,7 +1671,6 @@
 /ip firewall address-list add list=$ipsEtTarget address=202.59.208.104/32
 /ip firewall address-list add list=$ipsEtTarget address=202.63.241.45/32
 /ip firewall address-list add list=$ipsEtTarget address=202.65.239.47/32
-/ip firewall address-list add list=$ipsEtTarget address=202.69.169.162/32
 /ip firewall address-list add list=$ipsEtTarget address=202.70.78.237/32
 /ip firewall address-list add list=$ipsEtTarget address=202.79.29.108/32
 /ip firewall address-list add list=$ipsEtTarget address=202.104.14.68/32
@@ -1775,6 +1784,6 @@
 
 # realizado por megatron
 # se escriben al final: si la importacion se corta, el router lo detecta
-:global ipsEtGenerated "2026-12-15T04:57:30Z"
+:global ipsEtGenerated "2026-12-16T03:56:52Z"
 :global ipsEtSource "https://rules.emergingthreats.net/blockrules/compromised-ips.txt"
-:global ipsEtCount 1766
+:global ipsEtCount 1775
