@@ -1,6 +1,6 @@
 # IPS-MEGATRON ET compromised - realizado por megatron
 # fuente: https://rules.emergingthreats.net/blockrules/compromised-ips.txt
-# generado: 2027-01-01T11:13:40Z
+# generado: 2027-01-02T10:29:19Z
 # entradas: 1903
 # destino: ips_megatron_et_a o ips_megatron_et_b (se elige la lista vacia al importar)
 :global ipsEtTarget "ips_megatron_et_a"
@@ -1912,6 +1912,6 @@
 
 # realizado por megatron
 # se escriben al final: si la importacion se corta, el router lo detecta
-:global ipsEtGenerated "2027-01-01T11:13:40Z"
+:global ipsEtGenerated "2027-01-02T10:29:19Z"
 :global ipsEtSource "https://rules.emergingthreats.net/blockrules/compromised-ips.txt"
 :global ipsEtCount 1903
